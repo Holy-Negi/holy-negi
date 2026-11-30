@@ -75,9 +75,9 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #7 を作成 <sub>(15時間前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `第6回 宿題` <sub>(1日前)</sub>
 
-<sub>最終更新: 2026-11-29 11:14 JST</sub>
+<sub>最終更新: 2026-11-30 11:45 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -85,13 +85,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/44033614-dark.svg">
-  <img src="assets/molecule/44033614-light.svg" alt="N-(4-methoxy-7-methyl-1,3-benzothiazol-2-yl)-N-(oxolan-2-ylmethyl)naphthalene-1-carboxamide" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/117809893-dark.svg">
+  <img src="assets/molecule/117809893-light.svg" alt="2-[4-(4-Azido-2-methylbutan-2-yl)oxy-2-methylbutan-2-yl]oxyethyl 4-methylbenzenesulfonate" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/44033614">N-(4-methoxy-7-methyl-1,3-benzothiazol-2-yl)-N-(oxolan-2-ylmethyl)naphthalene-1-carboxamide</a></b><br>
-C<sub>25</sub>H<sub>24</sub>N<sub>2</sub>O<sub>3</sub>S · 432.5 g/mol · CID 44033614<br>
-<sub>Randomly picked from PubChem on 2026-11-29</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/117809893">2-[4-(4-Azido-2-methylbutan-2-yl)oxy-2-methylbutan-2-yl]oxyethyl 4-methylbenzenesulfonate</a></b><br>
+C<sub>19</sub>H<sub>31</sub>N<sub>3</sub>O<sub>5</sub>S · 413.5 g/mol · CID 117809893<br>
+<sub>Randomly picked from PubChem on 2026-11-30</sub>
 </div>
 <!-- MOLECULE:END -->
 
