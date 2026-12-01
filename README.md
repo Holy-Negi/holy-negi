@@ -75,9 +75,9 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `第6回 宿題` <sub>(1日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `Merge pull request #7 from Holy-Negi/lec06` <sub>(2日前)</sub>
 
-<sub>最終更新: 2026-11-30 11:45 JST</sub>
+<sub>最終更新: 2026-12-01 18:58 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -85,13 +85,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/117809893-dark.svg">
-  <img src="assets/molecule/117809893-light.svg" alt="2-[4-(4-Azido-2-methylbutan-2-yl)oxy-2-methylbutan-2-yl]oxyethyl 4-methylbenzenesulfonate" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/1380022-dark.svg">
+  <img src="assets/molecule/1380022-light.svg" alt="N-[(1R)-2,2,2-trichloro-1-(dibenzylamino)ethyl]propanamide" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/117809893">2-[4-(4-Azido-2-methylbutan-2-yl)oxy-2-methylbutan-2-yl]oxyethyl 4-methylbenzenesulfonate</a></b><br>
-C<sub>19</sub>H<sub>31</sub>N<sub>3</sub>O<sub>5</sub>S · 413.5 g/mol · CID 117809893<br>
-<sub>Randomly picked from PubChem on 2026-11-30</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/1380022">N-[(1R)-2,2,2-trichloro-1-(dibenzylamino)ethyl]propanamide</a></b><br>
+C<sub>19</sub>H<sub>21</sub>Cl<sub>3</sub>N<sub>2</sub>O · 399.7 g/mol · CID 1380022<br>
+<sub>Randomly picked from PubChem on 2026-12-01</sub>
 </div>
 <!-- MOLECULE:END -->
 
