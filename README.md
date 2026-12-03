@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(1日前)</sub>
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `Merge pull request #7 from Holy-Negi/lec06` <sub>(4日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(2日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `Merge pull request #7 from Holy-Negi/lec06` <sub>(5日前)</sub>
 
-<sub>最終更新: 2026-12-03 01:50 JST</sub>
+<sub>最終更新: 2026-12-04 06:00 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/104619012-dark.svg">
-  <img src="assets/molecule/104619012-light.svg" alt="2-amino-3,3,3-trifluoro-2-methyl-N-(4-methyl-1H-pyrazol-5-yl)propanamide" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/105112839-dark.svg">
+  <img src="assets/molecule/105112839-light.svg" alt="1-(benzimidazol-1-yl)-N-methyl-5-methylsulfonylpentan-2-amine" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/104619012">2-amino-3,3,3-trifluoro-2-methyl-N-(4-methyl-1H-pyrazol-5-yl)propanamide</a></b><br>
-C<sub>8</sub>H<sub>11</sub>F<sub>3</sub>N<sub>4</sub>O · 236.19 g/mol · CID 104619012<br>
-<sub>Randomly picked from PubChem on 2026-12-03</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/105112839">1-(benzimidazol-1-yl)-N-methyl-5-methylsulfonylpentan-2-amine</a></b><br>
+C<sub>14</sub>H<sub>21</sub>N<sub>3</sub>O<sub>2</sub>S · 295.40 g/mol · CID 105112839<br>
+<sub>Randomly picked from PubChem on 2026-12-04</sub>
 </div>
 <!-- MOLECULE:END -->
 
