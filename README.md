@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(2日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(3日前)</sub>
 - [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `Merge pull request #7 from Holy-Negi/lec06` <sub>(5日前)</sub>
 
-<sub>最終更新: 2026-12-04 06:00 JST</sub>
+<sub>最終更新: 2026-12-04 19:41 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,12 +86,12 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/105112839-dark.svg">
-  <img src="assets/molecule/105112839-light.svg" alt="1-(benzimidazol-1-yl)-N-methyl-5-methylsulfonylpentan-2-amine" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/66864000-dark.svg">
+  <img src="assets/molecule/66864000-light.svg" alt="7-(3,4-dimethoxyphenyl)-4-ethoxy-2-piperidin-4-yl-5H-pyrimido[5,4-b]indole" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/105112839">1-(benzimidazol-1-yl)-N-methyl-5-methylsulfonylpentan-2-amine</a></b><br>
-C<sub>14</sub>H<sub>21</sub>N<sub>3</sub>O<sub>2</sub>S · 295.40 g/mol · CID 105112839<br>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/66864000">7-(3,4-dimethoxyphenyl)-4-ethoxy-2-piperidin-4-yl-5H-pyrimido[5,4-b]indole</a></b><br>
+C<sub>25</sub>H<sub>28</sub>N<sub>4</sub>O<sub>3</sub> · 432.5 g/mol · CID 66864000<br>
 <sub>Randomly picked from PubChem on 2026-12-04</sub>
 </div>
 <!-- MOLECULE:END -->
