@@ -57,7 +57,7 @@
 
 | Project                                                                   | Description                                              | Tech                                          |
 | ------------------------------------------------------------------------- | -------------------------------------------------------- | --------------------------------------------- |
-| [**synth-eln**](https://github.com/Holy-Negi/synth-eln)                   | 化学物性値計算・自動当量表生成機能を有した電子実験ノート | Python · FastAPI · PostgreSQL · React · RDKit |
+| [**synth-eln**](https://github.com/Holy-Negi/synth-eln)    (諸事情によりプライベートとしています)               | 化学物性値計算・自動当量表生成機能を有した電子実験ノート | Python · FastAPI · PostgreSQL · React · RDKit |
 | [**Structure_Exporter**](https://github.com/Holy-Negi/Structure_Exporter) | ChemDraw の選択範囲を SVG / PNG で書き出すアドイン       | ChemDraw · JavaScript                         |
 | **latex-for-chemists**                                                    | 🚧 Coming soon...                                         | LaTeX                                         |
 
