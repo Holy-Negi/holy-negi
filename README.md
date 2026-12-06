@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(3日前)</sub>
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `Merge pull request #7 from Holy-Negi/lec06` <sub>(6日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(4日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `Merge pull request #7 from Holy-Negi/lec06` <sub>(7日前)</sub>
 
-<sub>最終更新: 2026-12-05 11:56 JST</sub>
+<sub>最終更新: 2026-12-06 11:25 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/124853551-dark.svg">
-  <img src="assets/molecule/124853551-light.svg" alt="N-[4-methyl-1-[(1R)-1-phenylethyl]pyrazol-3-yl]-4-(3-propyl-1,2,4-oxadiazol-5-yl)butanamide" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/15946236-dark.svg">
+  <img src="assets/molecule/15946236-light.svg" alt="N-cyclopentyl-7-methoxy-2-oxo-8-pentoxy-1H-quinoline-3-carboxamide" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/124853551">N-[4-methyl-1-[(1R)-1-phenylethyl]pyrazol-3-yl]-4-(3-propyl-1,2,4-oxadiazol-5-yl)butanamide</a></b><br>
-C<sub>21</sub>H<sub>27</sub>N<sub>5</sub>O<sub>2</sub> · 381.5 g/mol · CID 124853551<br>
-<sub>Randomly picked from PubChem on 2026-12-05</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/15946236">N-cyclopentyl-7-methoxy-2-oxo-8-pentoxy-1H-quinoline-3-carboxamide</a></b><br>
+C<sub>21</sub>H<sub>28</sub>N<sub>2</sub>O<sub>4</sub> · 372.5 g/mol · CID 15946236<br>
+<sub>Randomly picked from PubChem on 2026-12-06</sub>
 </div>
 <!-- MOLECULE:END -->
 
