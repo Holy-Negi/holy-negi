@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(4日前)</sub>
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `Merge pull request #7 from Holy-Negi/lec06` <sub>(7日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `Merge pull request #8 from Holy-Negi/lec07` <sub>(12時間前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(5日前)</sub>
 
-<sub>最終更新: 2026-12-06 11:25 JST</sub>
+<sub>最終更新: 2026-12-07 11:39 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/15946236-dark.svg">
-  <img src="assets/molecule/15946236-light.svg" alt="N-cyclopentyl-7-methoxy-2-oxo-8-pentoxy-1H-quinoline-3-carboxamide" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/144113331-dark.svg">
+  <img src="assets/molecule/144113331-light.svg" alt="4-(2,6-dimethylmorpholin-4-yl)-N-[5-(4-fluorophenyl)-1,3,4-oxadiazol-2-yl]benzamide" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/15946236">N-cyclopentyl-7-methoxy-2-oxo-8-pentoxy-1H-quinoline-3-carboxamide</a></b><br>
-C<sub>21</sub>H<sub>28</sub>N<sub>2</sub>O<sub>4</sub> · 372.5 g/mol · CID 15946236<br>
-<sub>Randomly picked from PubChem on 2026-12-06</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/144113331">4-(2,6-dimethylmorpholin-4-yl)-N-[5-(4-fluorophenyl)-1,3,4-oxadiazol-2-yl]benzamide</a></b><br>
+C<sub>21</sub>H<sub>21</sub>FN<sub>4</sub>O<sub>3</sub> · 396.4 g/mol · CID 144113331<br>
+<sub>Randomly picked from PubChem on 2026-12-07</sub>
 </div>
 <!-- MOLECULE:END -->
 
