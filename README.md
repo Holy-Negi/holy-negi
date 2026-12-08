@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `Merge pull request #8 from Holy-Negi/lec07` <sub>(12時間前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(5日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `Merge branch 'matsuolab:main' into main` <sub>(1日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(6日前)</sub>
 
-<sub>最終更新: 2026-12-07 11:39 JST</sub>
+<sub>最終更新: 2026-12-08 16:09 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/144113331-dark.svg">
-  <img src="assets/molecule/144113331-light.svg" alt="4-(2,6-dimethylmorpholin-4-yl)-N-[5-(4-fluorophenyl)-1,3,4-oxadiazol-2-yl]benzamide" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/141836957-dark.svg">
+  <img src="assets/molecule/141836957-light.svg" alt="6,14-Dimethylpentacyclo[8.8.0.02,7.05,7.011,16]octadeca-11(16),12,14-triene" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/144113331">4-(2,6-dimethylmorpholin-4-yl)-N-[5-(4-fluorophenyl)-1,3,4-oxadiazol-2-yl]benzamide</a></b><br>
-C<sub>21</sub>H<sub>21</sub>FN<sub>4</sub>O<sub>3</sub> · 396.4 g/mol · CID 144113331<br>
-<sub>Randomly picked from PubChem on 2026-12-07</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/141836957">6,14-Dimethylpentacyclo[8.8.0.02,7.05,7.011,16]octadeca-11(16),12,14-triene</a></b><br>
+C<sub>20</sub>H<sub>26</sub> · 266.4 g/mol · CID 141836957<br>
+<sub>Randomly picked from PubChem on 2026-12-08</sub>
 </div>
 <!-- MOLECULE:END -->
 
