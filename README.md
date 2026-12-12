@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `Merge branch 'matsuolab:main' into main` <sub>(4日前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(10日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `Merge branch 'matsuolab:main' into main` <sub>(5日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(11日前)</sub>
 
-<sub>最終更新: 2026-12-11 19:56 JST</sub>
+<sub>最終更新: 2026-12-12 20:13 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/87665716-dark.svg">
-  <img src="assets/molecule/87665716-light.svg" alt="4-Bromo-2-(1-bromoethyl)pentanoic acid" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/20053748-dark.svg">
+  <img src="assets/molecule/20053748-light.svg" alt="H-DL-Val-DL-Trp-DL-Gln-DL-xiIle-OH" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/87665716">4-Bromo-2-(1-bromoethyl)pentanoic acid</a></b><br>
-C<sub>7</sub>H<sub>12</sub>Br<sub>2</sub>O<sub>2</sub> · 287.98 g/mol · CID 87665716<br>
-<sub>Randomly picked from PubChem on 2026-12-11</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/20053748">H-DL-Val-DL-Trp-DL-Gln-DL-xiIle-OH</a></b><br>
+C<sub>27</sub>H<sub>40</sub>N<sub>6</sub>O<sub>6</sub> · 544.6 g/mol · CID 20053748<br>
+<sub>Randomly picked from PubChem on 2026-12-12</sub>
 </div>
 <!-- MOLECULE:END -->
 
