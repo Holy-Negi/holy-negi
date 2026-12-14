@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #10 を作成 <sub>(2時間前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(12日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `第8回 GitHub Actions の設定ファイルを追加` <sub>(1日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(13日前)</sub>
 
-<sub>最終更新: 2026-12-13 18:08 JST</sub>
+<sub>最終更新: 2026-12-14 18:32 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/151109520-dark.svg">
-  <img src="assets/molecule/151109520-light.svg" alt="2-[3,4-Bis(oxiran-2-ylmethyl)phenyl]ethenol" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/104174440-dark.svg">
+  <img src="assets/molecule/104174440-light.svg" alt="1-[2-(2-Bicyclo[2.2.1]heptanyl)-4-methyl-1,3-thiazol-5-yl]ethanone" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/151109520">2-[3,4-Bis(oxiran-2-ylmethyl)phenyl]ethenol</a></b><br>
-C<sub>14</sub>H<sub>16</sub>O<sub>3</sub> · 232.27 g/mol · CID 151109520<br>
-<sub>Randomly picked from PubChem on 2026-12-13</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/104174440">1-[2-(2-Bicyclo[2.2.1]heptanyl)-4-methyl-1,3-thiazol-5-yl]ethanone</a></b><br>
+C<sub>13</sub>H<sub>17</sub>NOS · 235.35 g/mol · CID 104174440<br>
+<sub>Randomly picked from PubChem on 2026-12-14</sub>
 </div>
 <!-- MOLECULE:END -->
 
