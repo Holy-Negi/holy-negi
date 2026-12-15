@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `第8回 GitHub Actions の設定ファイルを追加` <sub>(1日前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(13日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `第8回 GitHub Actions の設定ファイルを追加` <sub>(2日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(14日前)</sub>
 
-<sub>最終更新: 2026-12-14 18:32 JST</sub>
+<sub>最終更新: 2026-12-16 00:28 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/104174440-dark.svg">
-  <img src="assets/molecule/104174440-light.svg" alt="1-[2-(2-Bicyclo[2.2.1]heptanyl)-4-methyl-1,3-thiazol-5-yl]ethanone" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/16741603-dark.svg">
+  <img src="assets/molecule/16741603-light.svg" alt="2-(1-Hydroxypropyl)-5-methylidenecyclopent-2-en-1-one" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/104174440">1-[2-(2-Bicyclo[2.2.1]heptanyl)-4-methyl-1,3-thiazol-5-yl]ethanone</a></b><br>
-C<sub>13</sub>H<sub>17</sub>NOS · 235.35 g/mol · CID 104174440<br>
-<sub>Randomly picked from PubChem on 2026-12-14</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/16741603">2-(1-Hydroxypropyl)-5-methylidenecyclopent-2-en-1-one</a></b><br>
+C<sub>9</sub>H<sub>12</sub>O<sub>2</sub> · 152.19 g/mol · CID 16741603<br>
+<sub>Randomly picked from PubChem on 2026-12-16</sub>
 </div>
 <!-- MOLECULE:END -->
 
