@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `第8回 GitHub Actions の設定ファイルを追加` <sub>(3日前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(15日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `第8回 GitHub Actions の設定ファイルを追加` <sub>(4日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(16日前)</sub>
 
-<sub>最終更新: 2026-12-16 18:30 JST</sub>
+<sub>最終更新: 2026-12-18 09:44 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/144875525-dark.svg">
-  <img src="assets/molecule/144875525-light.svg" alt="5-Methyl-2-[[3-methyl-4-(2-methylpropyl)cyclohexyl]methyl]oxane" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/116014458-dark.svg">
+  <img src="assets/molecule/116014458-light.svg" alt="2-acetyl-7-ethyl-3,4-dihydro-1H-2-benzazepin-5-one" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/144875525">5-Methyl-2-[[3-methyl-4-(2-methylpropyl)cyclohexyl]methyl]oxane</a></b><br>
-C<sub>18</sub>H<sub>34</sub>O · 266.5 g/mol · CID 144875525<br>
-<sub>Randomly picked from PubChem on 2026-12-16</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/116014458">2-acetyl-7-ethyl-3,4-dihydro-1H-2-benzazepin-5-one</a></b><br>
+C<sub>14</sub>H<sub>17</sub>NO<sub>2</sub> · 231.29 g/mol · CID 116014458<br>
+<sub>Randomly picked from PubChem on 2026-12-18</sub>
 </div>
 <!-- MOLECULE:END -->
 
