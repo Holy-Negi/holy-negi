@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — `第8回 GitHub Actions の設定ファイルを追加` <sub>(6日前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(18日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(19時間前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(19日前)</sub>
 
-<sub>最終更新: 2026-12-20 08:55 JST</sub>
+<sub>最終更新: 2026-12-21 09:28 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/108495037-dark.svg">
-  <img src="assets/molecule/108495037-light.svg" alt="6-[(3-Chloro-2,2-dimethylpropanoyl)amino]-5-oxohexanoic acid" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/72170583-dark.svg">
+  <img src="assets/molecule/72170583-light.svg" alt="[2-(1,3-Benzodioxol-5-ylmethylidene)-3-oxo-1-benzofuran-6-yl] 4-fluorobenzoate" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/108495037">6-[(3-Chloro-2,2-dimethylpropanoyl)amino]-5-oxohexanoic acid</a></b><br>
-C<sub>11</sub>H<sub>18</sub>ClNO<sub>4</sub> · 263.72 g/mol · CID 108495037<br>
-<sub>Randomly picked from PubChem on 2026-12-20</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/72170583">[2-(1,3-Benzodioxol-5-ylmethylidene)-3-oxo-1-benzofuran-6-yl] 4-fluorobenzoate</a></b><br>
+C<sub>23</sub>H<sub>13</sub>FO<sub>6</sub> · 404.3 g/mol · CID 72170583<br>
+<sub>Randomly picked from PubChem on 2026-12-21</sub>
 </div>
 <!-- MOLECULE:END -->
 
