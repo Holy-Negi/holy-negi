@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(1日前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(20日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(2日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(21日前)</sub>
 
-<sub>最終更新: 2026-12-22 11:43 JST</sub>
+<sub>最終更新: 2026-12-23 10:27 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/93161207-dark.svg">
-  <img src="assets/molecule/93161207-light.svg" alt="(2R)-1-[(2-fluorophenyl)methyl-(3-methoxypropyl)amino]-3-prop-2-enoxypropan-2-ol" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/1448177-dark.svg">
+  <img src="assets/molecule/1448177-light.svg" alt="(2R)-2-(4-methylphenyl)-2-(5-methyl-[1,2,4]triazolo[1,5-a]pyrimidin-7-yl)acetonitrile" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/93161207">(2R)-1-[(2-fluorophenyl)methyl-(3-methoxypropyl)amino]-3-prop-2-enoxypropan-2-ol</a></b><br>
-C<sub>17</sub>H<sub>26</sub>FNO<sub>3</sub> · 311.4 g/mol · CID 93161207<br>
-<sub>Randomly picked from PubChem on 2026-12-22</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/1448177">(2R)-2-(4-methylphenyl)-2-(5-methyl-[1,2,4]triazolo[1,5-a]pyrimidin-7-yl)acetonitrile</a></b><br>
+C<sub>15</sub>H<sub>13</sub>N<sub>5</sub> · 263.30 g/mol · CID 1448177<br>
+<sub>Randomly picked from PubChem on 2026-12-23</sub>
 </div>
 <!-- MOLECULE:END -->
 
