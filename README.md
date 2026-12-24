@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(2日前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(21日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(3日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(22日前)</sub>
 
-<sub>最終更新: 2026-12-23 10:27 JST</sub>
+<sub>最終更新: 2026-12-24 10:32 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/1448177-dark.svg">
-  <img src="assets/molecule/1448177-light.svg" alt="(2R)-2-(4-methylphenyl)-2-(5-methyl-[1,2,4]triazolo[1,5-a]pyrimidin-7-yl)acetonitrile" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/68291560-dark.svg">
+  <img src="assets/molecule/68291560-light.svg" alt="benzyl N-(3-hydroxy-2,2,3-trimethylcyclopentyl)carbamate" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/1448177">(2R)-2-(4-methylphenyl)-2-(5-methyl-[1,2,4]triazolo[1,5-a]pyrimidin-7-yl)acetonitrile</a></b><br>
-C<sub>15</sub>H<sub>13</sub>N<sub>5</sub> · 263.30 g/mol · CID 1448177<br>
-<sub>Randomly picked from PubChem on 2026-12-23</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/68291560">benzyl N-(3-hydroxy-2,2,3-trimethylcyclopentyl)carbamate</a></b><br>
+C<sub>16</sub>H<sub>23</sub>NO<sub>3</sub> · 277.36 g/mol · CID 68291560<br>
+<sub>Randomly picked from PubChem on 2026-12-24</sub>
 </div>
 <!-- MOLECULE:END -->
 
