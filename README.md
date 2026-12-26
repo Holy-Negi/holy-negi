@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(4日前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(23日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(5日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(24日前)</sub>
 
-<sub>最終更新: 2026-12-25 10:25 JST</sub>
+<sub>最終更新: 2026-12-26 10:18 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/100192462-dark.svg">
-  <img src="assets/molecule/100192462-light.svg" alt="Bes-N(Ph(3,4-diMe))Gly-N(Mbzl)Ala-NHBu" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/23148698-dark.svg">
+  <img src="assets/molecule/23148698-light.svg" alt="3-Octyltridecanal" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/100192462">Bes-N(Ph(3,4-diMe))Gly-N(Mbzl)Ala-NHBu</a></b><br>
-C<sub>31</sub>H<sub>39</sub>N<sub>3</sub>O<sub>4</sub>S · 549.7 g/mol · CID 100192462<br>
-<sub>Randomly picked from PubChem on 2026-12-25</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/23148698">3-Octyltridecanal</a></b><br>
+C<sub>21</sub>H<sub>42</sub>O · 310.6 g/mol · CID 23148698<br>
+<sub>Randomly picked from PubChem on 2026-12-26</sub>
 </div>
 <!-- MOLECULE:END -->
 
