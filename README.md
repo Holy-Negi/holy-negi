@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(6日前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(25日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(7日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(26日前)</sub>
 
-<sub>最終更新: 2026-12-27 09:54 JST</sub>
+<sub>最終更新: 2026-12-28 10:18 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/115437033-dark.svg">
-  <img src="assets/molecule/115437033-light.svg" alt="4-(2-Methoxyphenyl)-2,4-diazaspiro[5.5]undecane-3,5-dione" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/112271449-dark.svg">
+  <img src="assets/molecule/112271449-light.svg" alt="(3-Hydroxyazetidin-1-yl)-(5-methyl-1-quinolin-6-yltriazol-4-yl)methanone" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/115437033">4-(2-Methoxyphenyl)-2,4-diazaspiro[5.5]undecane-3,5-dione</a></b><br>
-C<sub>16</sub>H<sub>20</sub>N<sub>2</sub>O<sub>3</sub> · 288.34 g/mol · CID 115437033<br>
-<sub>Randomly picked from PubChem on 2026-12-27</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/112271449">(3-Hydroxyazetidin-1-yl)-(5-methyl-1-quinolin-6-yltriazol-4-yl)methanone</a></b><br>
+C<sub>16</sub>H<sub>15</sub>N<sub>5</sub>O<sub>2</sub> · 309.32 g/mol · CID 112271449<br>
+<sub>Randomly picked from PubChem on 2026-12-28</sub>
 </div>
 <!-- MOLECULE:END -->
 
