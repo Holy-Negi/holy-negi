@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(7日前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(26日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(8日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(27日前)</sub>
 
-<sub>最終更新: 2026-12-28 10:18 JST</sub>
+<sub>最終更新: 2026-12-29 12:45 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/112271449-dark.svg">
-  <img src="assets/molecule/112271449-light.svg" alt="(3-Hydroxyazetidin-1-yl)-(5-methyl-1-quinolin-6-yltriazol-4-yl)methanone" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/102982876-dark.svg">
+  <img src="assets/molecule/102982876-light.svg" alt="1-(2,5-Dibromothiophen-3-yl)-2-pentan-2-yloxyethanone" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/112271449">(3-Hydroxyazetidin-1-yl)-(5-methyl-1-quinolin-6-yltriazol-4-yl)methanone</a></b><br>
-C<sub>16</sub>H<sub>15</sub>N<sub>5</sub>O<sub>2</sub> · 309.32 g/mol · CID 112271449<br>
-<sub>Randomly picked from PubChem on 2026-12-28</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/102982876">1-(2,5-Dibromothiophen-3-yl)-2-pentan-2-yloxyethanone</a></b><br>
+C<sub>11</sub>H<sub>14</sub>Br<sub>2</sub>O<sub>2</sub>S · 370.10 g/mol · CID 102982876<br>
+<sub>Randomly picked from PubChem on 2026-12-29</sub>
 </div>
 <!-- MOLECULE:END -->
 
