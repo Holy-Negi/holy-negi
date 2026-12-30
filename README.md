@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(8日前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(27日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(9日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(28日前)</sub>
 
-<sub>最終更新: 2026-12-29 12:45 JST</sub>
+<sub>最終更新: 2026-12-30 10:54 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/102982876-dark.svg">
-  <img src="assets/molecule/102982876-light.svg" alt="1-(2,5-Dibromothiophen-3-yl)-2-pentan-2-yloxyethanone" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/76952614-dark.svg">
+  <img src="assets/molecule/76952614-light.svg" alt="N-(3-amino-3-hydroxyimino-2-methylpropyl)-2-ethylbutanamide" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/102982876">1-(2,5-Dibromothiophen-3-yl)-2-pentan-2-yloxyethanone</a></b><br>
-C<sub>11</sub>H<sub>14</sub>Br<sub>2</sub>O<sub>2</sub>S · 370.10 g/mol · CID 102982876<br>
-<sub>Randomly picked from PubChem on 2026-12-29</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/76952614">N-(3-amino-3-hydroxyimino-2-methylpropyl)-2-ethylbutanamide</a></b><br>
+C<sub>10</sub>H<sub>21</sub>N<sub>3</sub>O<sub>2</sub> · 215.29 g/mol · CID 76952614<br>
+<sub>Randomly picked from PubChem on 2026-12-30</sub>
 </div>
 <!-- MOLECULE:END -->
 
