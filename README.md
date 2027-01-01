@@ -75,10 +75,10 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(10日前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(29日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(11日前)</sub>
+- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(30日前)</sub>
 
-<sub>最終更新: 2026-12-31 10:45 JST</sub>
+<sub>最終更新: 2027-01-01 10:56 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +86,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/144066963-dark.svg">
-  <img src="assets/molecule/144066963-light.svg" alt="5,6-dimethyl-N,N,2-tripropylheptan-1-amine" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/133118415-dark.svg">
+  <img src="assets/molecule/133118415-light.svg" alt="3-fluoro-2-[(4aS*,7aS*)-octahydro-6H-pyrrolo[3,4-b]pyridin-6-ylcarbonyl]imidazo[1,2-a]pyridine" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/144066963">5,6-dimethyl-N,N,2-tripropylheptan-1-amine</a></b><br>
-C<sub>18</sub>H<sub>39</sub>N · 269.5 g/mol · CID 144066963<br>
-<sub>Randomly picked from PubChem on 2026-12-31</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/133118415">3-fluoro-2-[(4aS*,7aS*)-octahydro-6H-pyrrolo[3,4-b]pyridin-6-ylcarbonyl]imidazo[1,2-a]pyridine</a></b><br>
+C<sub>15</sub>H<sub>17</sub>FN<sub>4</sub>O · 288.32 g/mol · CID 133118415<br>
+<sub>Randomly picked from PubChem on 2027-01-01</sub>
 </div>
 <!-- MOLECULE:END -->
 
