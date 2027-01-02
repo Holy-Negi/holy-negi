@@ -75,10 +75,9 @@
 ### 📡 Recent activities
 
 <!-- ACTIVITY:START -->
-- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(11日前)</sub>
-- [`elabftw`](https://github.com/Holy-Negi/elabftw) — `bug/minor: prevent many api requests to get ror on sysconfig page (#7862` <sub>(30日前)</sub>
+- [`lecture-ai-engineering-2026`](https://github.com/Holy-Negi/lecture-ai-engineering-2026) — PR #11 を作成 <sub>(12日前)</sub>
 
-<sub>最終更新: 2027-01-01 10:56 JST</sub>
+<sub>最終更新: 2027-01-02 11:01 JST</sub>
 <!-- ACTIVITY:END -->
 
 ### ⚗️ Molecule of the Day
@@ -86,13 +85,13 @@
 <!-- MOLECULE:START -->
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/133118415-dark.svg">
-  <img src="assets/molecule/133118415-light.svg" alt="3-fluoro-2-[(4aS*,7aS*)-octahydro-6H-pyrrolo[3,4-b]pyridin-6-ylcarbonyl]imidazo[1,2-a]pyridine" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/molecule/146681824-dark.svg">
+  <img src="assets/molecule/146681824-light.svg" alt="ethyl 3-oxo-4,5,7,8-tetrahydro-2H-isoxazolo[4,5-d]azepine-6(3H)-carboxylate" width="360">
 </picture>
 <br>
-<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/133118415">3-fluoro-2-[(4aS*,7aS*)-octahydro-6H-pyrrolo[3,4-b]pyridin-6-ylcarbonyl]imidazo[1,2-a]pyridine</a></b><br>
-C<sub>15</sub>H<sub>17</sub>FN<sub>4</sub>O · 288.32 g/mol · CID 133118415<br>
-<sub>Randomly picked from PubChem on 2027-01-01</sub>
+<b><a href="https://pubchem.ncbi.nlm.nih.gov/compound/146681824">ethyl 3-oxo-4,5,7,8-tetrahydro-2H-isoxazolo[4,5-d]azepine-6(3H)-carboxylate</a></b><br>
+C<sub>10</sub>H<sub>14</sub>N<sub>2</sub>O<sub>4</sub> · 226.23 g/mol · CID 146681824<br>
+<sub>Randomly picked from PubChem on 2027-01-02</sub>
 </div>
 <!-- MOLECULE:END -->
 
